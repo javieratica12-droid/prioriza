@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan de repaso para la PAU y otros exámenes – Prioriza</title>
+  <meta name="description" content="Crea un plan de repaso día a día para la PAU o cualquier examen, según tus temas, su prioridad y los días que te quedan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera" id="cabecera"></header>
+
+  <main class="contenedor">
+    <h1>Plan de repaso</h1>
+
+    <div id="formulario" class="panel">
+      <div class="campos">
+        <label>Nivel
+          <select id="nivel">
+            <option value="eso">ESO</option>
+            <option value="bachillerato" selected>Bachillerato</option>
+            <option value="universidad">Universidad</option>
+          </select>
+        </label>
+        <label>Asignatura
+          <input id="asignatura" type="text" placeholder="Historia de España">
+        </label>
+        <label>Fecha del examen
+          <input id="fecha" type="date">
+        </label>
+        <label>Tipo de asignatura
+          <select id="tipo">
+            <option value="memorizar">Memorizar (historia, biología…)</option>
+            <option value="problemas">Resolver problemas (mates, física…)</option>
+            <option value="redactar">Redactar (lengua, filosofía…)</option>
+            <option value="idiomas">Idiomas (inglés, francés…)</option>
+          </select>
+        </label>
+      </div>
+
+      <fieldset>
+        <legend>Temas del examen</legend>
+        <div id="temas"></div>
+        <button type="button" id="añadir" class="secundario">Añadir tema</button>
+      </fieldset>
+
+      <p id="error" class="error" role="alert" hidden></p>
+      <button type="button" id="generar">Crear mi plan</button>
+    </div>
+
+    <section id="resultado" hidden aria-live="polite">
+      <div class="acciones">
+        <h2 id="titulo-plan">Tu plan</h2>
+        <div>
+          <button type="button" id="copiar" class="secundario">Copiar</button>
+          <button type="button" id="imprimir" class="secundario">Imprimir</button>
+        </div>
+      </div>
+      <p id="consejo" class="consejo"></p>
+      <div id="dias"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Prioriza no puede saber qué caerá en tu examen. El plan se basa en la prioridad que tú marcas.</p>
+  </footer>
+
+  <script src="plan.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>
