@@ -1,10 +1,10 @@
 // Para añadir una asignatura nueva: crea su página y añade una línea aquí.
 const ASIGNATURAS = [
-  { nombre: "Historia de España", url: "historia-de-espana.html" },
-  { nombre: "Lengua Castellana y Literatura", url: "lengua-castellana-y-literatura.html" },
-  { nombre: "Inglés (Lengua Extranjera II)", url: "ingles.html" },
-  { nombre: "Matemáticas II", url: "matematicas-ii.html" },
-  { nombre: "Matemáticas Aplicadas a las CCSS II", url: "matematicas-aplicadas-ccss-ii.html" },
+  { id: "historia", nombre: "Historia de España", url: "historia-de-espana.html", desc: "Del Antiguo Régimen a la democracia" },
+  { id: "lengua", nombre: "Lengua Castellana y Literatura", url: "lengua-castellana-y-literatura.html", desc: "Comentario, sintaxis y literatura" },
+  { id: "ingles", nombre: "Inglés (Lengua Extranjera II)", url: "ingles.html", desc: "Comprensión y writing" },
+  { id: "mates2", nombre: "Matemáticas II", url: "matematicas-ii.html", desc: "Análisis, álgebra, geometría y probabilidad" },
+  { id: "matesccss", nombre: "Matemáticas Aplicadas a las CCSS II", url: "matematicas-aplicadas-ccss-ii.html", desc: "Estadística, álgebra y análisis" },
 ];
 
 const paginaActual = location.pathname.split("/").pop() || "index.html";
@@ -73,12 +73,19 @@ function construirCabecera() {
 
 // Lista de guías visible en la portada (si existe el contenedor)
 function construirListaGuias() {
-  const ul = document.querySelector("#lista-guias");
-  if (!ul) return;
-  for (const { nombre, url } of ASIGNATURAS) {
-    const li = document.createElement("li");
-    li.appendChild(crearEnlace(nombre, url));
-    ul.appendChild(li);
+  const contenedor = document.querySelector("#lista-guias");
+  if (!contenedor) return;
+  for (const { id, nombre, url, desc } of ASIGNATURAS) {
+    const a = document.createElement("a");
+    a.className = "tarjeta";
+    a.href = url;
+    a.dataset.asig = id;
+    const titulo = document.createElement("strong");
+    titulo.textContent = nombre;
+    const detalle = document.createElement("span");
+    detalle.textContent = desc;
+    a.append(titulo, detalle);
+    contenedor.appendChild(a);
   }
 }
 
