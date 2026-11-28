@@ -3,6 +3,8 @@ const ASIGNATURAS = [
   { nombre: "Historia de España", url: "historia-de-espana.html" },
   { nombre: "Lengua Castellana y Literatura", url: "lengua-castellana-y-literatura.html" },
   { nombre: "Inglés (Lengua Extranjera II)", url: "ingles.html" },
+  { nombre: "Matemáticas II", url: "matematicas-ii.html" },
+  { nombre: "Matemáticas Aplicadas a las CCSS II", url: "matematicas-aplicadas-ccss-ii.html" },
 ];
 
 const paginaActual = location.pathname.split("/").pop() || "index.html";

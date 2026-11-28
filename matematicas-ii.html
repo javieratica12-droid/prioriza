@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matemáticas II 2º Bachillerato y PAU: guía de estudio – Prioriza</title>
+  <meta name="description" content="Guía de estudio de Matemáticas II de 2º de Bachillerato para la PAU: cómo es el examen, qué repasar y cómo organizarte según los días que te quedan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera" id="cabecera"></header>
+
+  <main class="contenedor">
+    <h1>Matemáticas II, 2º de Bachillerato</h1>
+    <p class="intro">Esta guía ordena los contenidos que se suelen evaluar en bloques de estudio. La organización es nuestra: tu profesor o tu libro pueden agruparlos de otra forma.</p>
+
+    <section class="panel" aria-labelledby="examen">
+      <h2 id="examen">Cómo es el examen</h2>
+      <p>El examen cambia según la comunidad, pero muchas han adoptado el modelo acordado por las universidades (CRUE). En ese modelo, el de Madrid para 2026, hay cinco preguntas: dos de Análisis, y una de Álgebra, una de Geometría y una de Probabilidad y estadística. El Análisis pesa el 40 % y las otras áreas el 20 % cada una.</p>
+      <p>Otras comunidades, como Andalucía, tienen una estructura propia, con ejercicios obligatorios y otros optativos.</p>
+      <p class="nota">Consulta el modelo oficial de tu comunidad antes de fiarte de este resumen.</p>
+    </section>
+
+    <section aria-labelledby="bloques">
+      <h2 id="bloques">Qué repasar</h2>
+      <p class="nota">Marcamos el Análisis como prioridad alta porque, en el modelo de Madrid, pesa el doble que cada una de las demás áreas. Ajusta la prioridad si tu comunidad reparte distinto.</p>
+
+      <article class="bloque" data-prio="alta"><h3>Análisis: límites y continuidad</h3><p>Cálculo de límites, continuidad y teoremas básicos como Bolzano y el del valor medio.</p></article>
+      <article class="bloque" data-prio="alta"><h3>Análisis: derivadas y estudio de funciones</h3><p>Derivadas, crecimiento, extremos, curvatura, asíntotas y problemas de optimización.</p></article>
+      <article class="bloque" data-prio="alta"><h3>Análisis: integrales y áreas</h3><p>Primitivas, integral definida y cálculo de áreas.</p></article>
+      <article class="bloque" data-prio="media"><h3>Álgebra: matrices y determinantes</h3><p>Operaciones con matrices, determinantes, rango y matriz inversa.</p></article>
+      <article class="bloque" data-prio="media"><h3>Álgebra: sistemas de ecuaciones</h3><p>Discusión y resolución de sistemas de ecuaciones, también con parámetros.</p></article>
+      <article class="bloque" data-prio="media"><h3>Geometría: vectores</h3><p>Operaciones con vectores en el espacio y productos escalar, vectorial y mixto.</p></article>
+      <article class="bloque" data-prio="media"><h3>Geometría: rectas y planos</h3><p>Ecuaciones de rectas y planos, posiciones relativas, ángulos y distancias.</p></article>
+      <article class="bloque" data-prio="media"><h3>Probabilidad</h3><p>Probabilidad condicionada, sucesos independientes y teorema de Bayes.</p></article>
+      <article class="bloque" data-prio="media"><h3>Distribuciones binomial y normal</h3><p>Cálculo de probabilidades con las distribuciones binomial y normal.</p></article>
+
+      <button type="button" id="cargar" data-asignatura="Matemáticas II" data-tipo="problemas">Cargar estos temas en el planificador</button>
+    </section>
+
+    <section class="panel" aria-labelledby="metodo">
+      <h2 id="metodo">Cómo trabajar esta asignatura</h2>
+      <h3>Practica resolviendo</h3>
+      <p>En matemáticas se aprende haciendo ejercicios. Resuelve problemas de exámenes de años anteriores sin mirar la solución y corrígelos después.</p>
+      <h3>Explica lo que haces</h3>
+      <p>Escribe los pasos y justifica los resultados, porque en la corrección no solo cuenta el número final.</p>
+      <h3>Revisa tus errores</h3>
+      <p>Apunta los fallos que repites y vuelve a hacer esos ejercicios a los pocos días. Comprueba también qué calculadora permite tu comunidad.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Prioriza no puede saber qué caerá en tu examen. La guía es un apoyo, no sustituye a tu libro ni a tu profesor.</p>
+  </footer>
+
+  <script src="menu.js"></script>
+  <script src="guia.js"></script>
+</body>
+</html>
