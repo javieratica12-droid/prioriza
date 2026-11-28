@@ -84,3 +84,18 @@ function construirListaGuias() {
 
 construirCabecera();
 construirListaGuias();
+
+// Enlaces legales en el pie de todas las páginas
+function construirEnlacesLegales() {
+  const pie = document.querySelector(".pie");
+  if (!pie) return;
+  const p = document.createElement("p");
+  p.append(
+    crearEnlace("Política de privacidad y cookies", "privacidad.html"),
+    " · ",
+    crearEnlace("Aviso legal y contacto", "aviso-legal.html")
+  );
+  pie.appendChild(p);
+}
+
+construirEnlacesLegales();
